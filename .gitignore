@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE / tooling
+.idea/
+.vscode/
+*.code-workspace
+
+# Project runtime (regenerated locally)
+logs/
+
+# Jupyter / pytest (if used later)
+.ipynb_checkpoints/
+.pytest_cache/
+.coverage
+htmlcov/
+staging/

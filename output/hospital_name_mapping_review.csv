@@ -1,0 +1,81 @@
+bhi_name_raw,nsw_name_raw,hospital_name_std,nsw_hospital_name_std,suggested_nsw_name_raw,suggested_nsw_hospital_name_std,match_status,match_score,bhi_lhd_std,nsw_lhd_std,suggested_nsw_lhd_std,notes
+Armidale Hospital,Armidale Rural Referral Hospital,armidale,armidale,,,exact_standardised,1.0,hunter new england,hunter new england,,Standardised names matched exactly.
+Auburn Hospital,Auburn Hospital & Community Health Services,auburn,auburn,,,exact_standardised,1.0,western sydney,western sydney,,Standardised names matched exactly.
+Ballina District Hospital,Ballina District Hospital,ballina,ballina,,,exact_standardised,1.0,northern nsw,northern nsw,,Standardised names matched exactly.
+Bankstown-Lidcombe Hospital,Bankstown Lidcombe Hospital,bankstown lidcombe,bankstown lidcombe,,,exact_standardised,1.0,south western sydney,south western sydney,,Standardised names matched exactly.
+Batemans Bay Hospital and Health Service,Bateman's Bay District Hospital,batemans bay,bateman s bay,,,manual_alias,1.0,southern nsw,southern nsw,,Explicit alias for observed BHI/NSW source-name variant; review retained in mapping output.
+Bathurst Health Service,Bathurst Base Hospital,bathurst,bathurst,,,exact_standardised,1.0,western nsw,western nsw,,Standardised names matched exactly.
+Belmont Hospital,Belmont Hospital,belmont,belmont,,,exact_standardised,1.0,hunter new england,hunter new england,,Standardised names matched exactly.
+Blacktown Hospital,Blacktown Hospital,blacktown,blacktown,,,exact_standardised,1.0,western sydney,western sydney,,Standardised names matched exactly.
+Blue Mountains District ANZAC Memorial Hospital,Blue Mountains District ANZAC Memorial Hospital,blue mountains anzac memorial,blue mountains anzac memorial,,,exact_standardised,1.0,nepean blue mountains,nepean blue mountains,,Standardised names matched exactly.
+Bowral and District Hospital,Bowral Hospital,bowral,bowral,,,exact_standardised,1.0,south western sydney,south western sydney,,Standardised names matched exactly.
+Broken Hill Health Service,Broken Hill Base Hospital,broken hill,broken hill,,,exact_standardised,1.0,far west,far west,,Standardised names matched exactly.
+Byron Central Hospital,,byron central,,Byron District Hospital,byron,unmatched_possible_candidate,0.5556,northern nsw,,northern nsw,Not joined automatically; nearest candidate similarity 0.56 requires manual review.
+Calvary Mater Newcastle,Calvary Mater Newcastle,calvary mater newcastle,calvary mater newcastle,,,exact_standardised,1.0,hunter new england,hunter new england,,Standardised names matched exactly.
+Camden Hospital,Camden Hospital,camden,camden,,,exact_standardised,1.0,south western sydney,south western sydney,,Standardised names matched exactly.
+Campbelltown Hospital,Campbelltown Hospital,campbelltown,campbelltown,,,exact_standardised,1.0,south western sydney,south western sydney,,Standardised names matched exactly.
+Canterbury Hospital,Canterbury Hospital,canterbury,canterbury,,,exact_standardised,1.0,sydney,sydney,,Standardised names matched exactly.
+Casino & District Memorial Hospital,Casino & District Memorial Hospital,casino memorial,casino memorial,,,exact_standardised,1.0,northern nsw,northern nsw,,Standardised names matched exactly.
+Cessnock Hospital,Cessnock District Hospital,cessnock,cessnock,,,exact_standardised,1.0,hunter new england,hunter new england,,Standardised names matched exactly.
+Coffs Harbour Health Campus,Coffs Harbour Base Hospital,coffs harbour health campus,coffs harbour,,,manual_alias,1.0,mid north coast,mid north coast,,Explicit alias for observed BHI/NSW source-name variant; review retained in mapping output.
+Concord Repatriation General Hospital,Concord Repatriation General Hospital,concord repatriation general,concord repatriation general,,,exact_standardised,1.0,sydney,sydney,,Standardised names matched exactly.
+Cooma Hospital and Health Service,Cooma Hospital & Health Service,cooma,cooma,,,exact_standardised,1.0,southern nsw,southern nsw,,Standardised names matched exactly.
+Cowra Health Service,Cowra District Hospital,cowra,cowra,,,exact_standardised,1.0,western nsw,western nsw,,Standardised names matched exactly.
+Deniliquin Health Service,Deniliquin Hospital,deniliquin,deniliquin,,,exact_standardised,1.0,murrumbidgee,murrumbidgee,,Standardised names matched exactly.
+Dubbo Hospital,Dubbo Base Hospital,dubbo,dubbo,,,exact_standardised,1.0,western nsw,western nsw,,Standardised names matched exactly.
+Fairfield Hospital,Fairfield Hospital,fairfield,fairfield,,,exact_standardised,1.0,south western sydney,south western sydney,,Standardised names matched exactly.
+Gosford Hospital,Gosford Hospital,gosford,gosford,,,exact_standardised,1.0,central coast,central coast,,Standardised names matched exactly.
+Goulburn Base Hospital,Goulburn Base Hospital,goulburn,goulburn,,,exact_standardised,1.0,southern nsw,southern nsw,,Standardised names matched exactly.
+Grafton Base Hospital,Grafton Base Hospital,grafton,grafton,,,exact_standardised,1.0,northern nsw,northern nsw,,Standardised names matched exactly.
+Griffith Base Hospital,Griffith Base Hospital,griffith,griffith,,,exact_standardised,1.0,murrumbidgee,murrumbidgee,,Standardised names matched exactly.
+Gunnedah Hospital,Gunnedah District Hospital,gunnedah,gunnedah,,,exact_standardised,1.0,hunter new england,hunter new england,,Standardised names matched exactly.
+Hawkesbury District Hospital,,hawkesbury,,Canterbury Hospital,canterbury,unmatched_possible_candidate,0.6,nepean blue mountains,,sydney,Not joined automatically; nearest candidate similarity 0.60 requires manual review.
+Hornsby Ku-ring-gai Hospital,Hornsby Ku-ring-gai Hospital,hornsby ku ring gai,hornsby ku ring gai,,,exact_standardised,1.0,northern sydney,northern sydney,,Standardised names matched exactly.
+Inverell Hospital,Inverell District Hospital,inverell,inverell,,,exact_standardised,1.0,hunter new england,hunter new england,,Standardised names matched exactly.
+John Hunter Hospital,John Hunter Hospital (including Royal Newcastle Centre and John Hunter Children's Hospital),john hunter,john hunter including royal newcastle centre john hunter children s,,,manual_alias,1.0,hunter new england,hunter new england,,Explicit alias for observed BHI/NSW source-name variant; review retained in mapping output.
+Kempsey District Hospital,Kempsey District Hospital,kempsey,kempsey,,,exact_standardised,1.0,mid north coast,mid north coast,,Standardised names matched exactly.
+Kurri Kurri Hospital,Kurri Kurri Hospital,kurri kurri,kurri kurri,,,exact_standardised,1.0,hunter new england,hunter new england,,Standardised names matched exactly.
+Lachlan Health Service - Forbes,Forbes District Hospital,lachlan forbes,forbes,,,manual_alias,1.0,western nsw,western nsw,,Explicit alias for observed BHI/NSW source-name variant; review retained in mapping output.
+Lismore Base Hospital,Lismore Base Hospital,lismore,lismore,,,exact_standardised,1.0,northern nsw,northern nsw,,Standardised names matched exactly.
+Lithgow Hospital,Lithgow Integrated Health Service,lithgow,lithgow integrated,,,manual_alias,1.0,nepean blue mountains,nepean blue mountains,,Explicit alias for observed BHI/NSW source-name variant; review retained in mapping output.
+Liverpool Hospital,Liverpool Hospital,liverpool,liverpool,,,exact_standardised,1.0,south western sydney,south western sydney,,Standardised names matched exactly.
+Macksville District Hospital,Macksville District Hospital,macksville,macksville,,,exact_standardised,1.0,mid north coast,mid north coast,,Standardised names matched exactly.
+Maclean District Hospital,Maclean District Hospital,maclean,maclean,,,exact_standardised,1.0,northern nsw,northern nsw,,Standardised names matched exactly.
+Maitland Hospital,The New Maitland Hospital,maitland,new maitland,,,manual_alias,1.0,hunter new england,hunter new england,,Explicit alias for observed BHI/NSW source-name variant; review retained in mapping output.
+Manly Hospital,Manly Hospital,manly,manly,,,exact_standardised,1.0,northern sydney,northern sydney,,Standardised names matched exactly.
+Manning Hospital,Manning Rural Referral Hospital (Taree),manning,manning taree,,,manual_alias,1.0,hunter new england,hunter new england,,Explicit alias for observed BHI/NSW source-name variant; review retained in mapping output.
+Milton Ulladulla Hospital,Milton Ulladulla Hospital,milton ulladulla,milton ulladulla,,,exact_standardised,1.0,illawarra shoalhaven,illawarra shoalhaven,,Standardised names matched exactly.
+Mona Vale Hospital,Mona Vale Hospital,mona vale,mona vale,,,exact_standardised,1.0,northern sydney,northern sydney,,Standardised names matched exactly.
+Moree Hospital,Moree District Hospital,moree,moree,,,exact_standardised,1.0,hunter new england,hunter new england,,Standardised names matched exactly.
+Moruya Hospital and Health Service,Moruya District Hospital,moruya,moruya,,,exact_standardised,1.0,southern nsw,southern nsw,,Standardised names matched exactly.
+Mount Druitt Hospital,Mount Druitt Hospital,mount druitt,mount druitt,,,exact_standardised,1.0,western sydney,western sydney,,Standardised names matched exactly.
+Mudgee Health Service,Mudgee Health Service,mudgee,mudgee,,,exact_standardised,1.0,western nsw,western nsw,,Standardised names matched exactly.
+Murwillumbah District Hospital,Murwillumbah District Hospital,murwillumbah,murwillumbah,,,exact_standardised,1.0,northern nsw,northern nsw,,Standardised names matched exactly.
+Muswellbrook Hospital,Muswellbrook Hospital,muswellbrook,muswellbrook,,,exact_standardised,1.0,hunter new england,hunter new england,,Standardised names matched exactly.
+Narrabri Hospital,Narrabri District Hospital,narrabri,narrabri,,,exact_standardised,1.0,hunter new england,hunter new england,,Standardised names matched exactly.
+Nepean Hospital,Nepean Hospital,nepean,nepean,,,exact_standardised,1.0,nepean blue mountains,nepean blue mountains,,Standardised names matched exactly.
+Northern Beaches Hospital,Northern Beaches Hospital,northern beaches,northern beaches,,,exact_standardised,1.0,northern sydney,northern sydney,,Standardised names matched exactly.
+Orange Health Service,Orange Health Service,orange,orange,,,exact_standardised,1.0,western nsw,western nsw,,Standardised names matched exactly.
+Port Macquarie Base Hospital,Port Macquarie Base Hospital,port macquarie,port macquarie,,,exact_standardised,1.0,mid north coast,mid north coast,,Standardised names matched exactly.
+Prince of Wales Hospital,Prince of Wales Hospital,prince of wales,prince of wales,,,exact_standardised,1.0,south eastern sydney,south eastern sydney,,Standardised names matched exactly.
+Queanbeyan Hospital and Health Service,Queanbeyan District Hospital,queanbeyan,queanbeyan,,,exact_standardised,1.0,southern nsw,southern nsw,,Standardised names matched exactly.
+Royal North Shore Hospital,Royal North Shore Hospital,royal north shore,royal north shore,,,exact_standardised,1.0,northern sydney,northern sydney,,Standardised names matched exactly.
+Royal Prince Alfred Hospital,Royal Prince Alfred Hospital,royal prince alfred,royal prince alfred,,,exact_standardised,1.0,sydney,sydney,,Standardised names matched exactly.
+Ryde Hospital,Ryde Hospital,ryde,ryde,,,exact_standardised,1.0,northern sydney,northern sydney,,Standardised names matched exactly.
+Shellharbour Hospital,Shellharbour Hospital,shellharbour,shellharbour,,,exact_standardised,1.0,illawarra shoalhaven,illawarra shoalhaven,,Standardised names matched exactly.
+Shoalhaven District Memorial Hospital,Shoalhaven Hospital,shoalhaven memorial,shoalhaven,,,manual_alias,1.0,illawarra shoalhaven,illawarra shoalhaven,,Explicit alias for observed BHI/NSW source-name variant; review retained in mapping output.
+Singleton Hospital,Singleton District Hospital,singleton,singleton,,,exact_standardised,1.0,hunter new england,hunter new england,,Standardised names matched exactly.
+South East Regional Hospital,,south east regional,,"Scott Memorial Hospital, Scone",scott memorial scone,unmatched_possible_candidate,0.4615,southern nsw,,hunter new england,Not joined automatically; nearest candidate similarity 0.46 requires manual review.
+St George Hospital,St George Hospital,st george,st george,,,exact_standardised,1.0,south eastern sydney,south eastern sydney,,Standardised names matched exactly.
+St Vincent's Hospital Sydney,St Vincent's Hospital,st vincent s sydney,st vincent s,,,manual_alias,1.0,st vincent s network,st vincent s network,,Explicit alias for observed BHI/NSW source-name variant; review retained in mapping output.
+Sutherland Hospital,Sutherland Hospital & Community Health Service,sutherland,sutherland community,,,manual_alias,1.0,south eastern sydney,south eastern sydney,,Explicit alias for observed BHI/NSW source-name variant; review retained in mapping output.
+"Sydney Children's Hospital, Randwick",Sydney Children's Hospital,sydney children s randwick,sydney children s,,,manual_alias,1.0,sydney children s hospitals network,sydney children s hospitals network,,Explicit alias for observed BHI/NSW source-name variant; review retained in mapping output.
+Sydney Hospital and Sydney Eye Hospital,Sydney Hospital & Sydney Eye Hospital,sydney sydney eye,sydney sydney eye,,,exact_standardised,1.0,south eastern sydney,south eastern sydney,,Standardised names matched exactly.
+Tamworth Hospital,Tamworth Rural Referral Hospital,tamworth,tamworth,,,exact_standardised,1.0,hunter new england,hunter new england,,Standardised names matched exactly.
+The Children's Hospital at Westmead,The Children's Hospital at Westmead,children s at westmead,children s at westmead,,,exact_standardised,1.0,sydney children s hospitals network,sydney children s hospitals network,,Standardised names matched exactly.
+Tweed Valley Hospital,Tweed Valley Hospital,tweed valley,tweed valley,,,exact_standardised,1.0,northern nsw,northern nsw,,Standardised names matched exactly.
+Wagga Wagga Base Hospital,Wagga Wagga Base Hospital,wagga wagga,wagga wagga,,,exact_standardised,1.0,murrumbidgee,murrumbidgee,,Standardised names matched exactly.
+Westmead Hospital,Westmead Hospital,westmead,westmead,,,exact_standardised,1.0,western sydney,western sydney,,Standardised names matched exactly.
+Wollongong Hospital,Wollongong Hospital,wollongong,wollongong,,,exact_standardised,1.0,illawarra shoalhaven,illawarra shoalhaven,,Standardised names matched exactly.
+Wyong Hospital,Wyong Public Hospital,wyong,wyong,,,exact_standardised,1.0,central coast,central coast,,Standardised names matched exactly.
+Young Health Service,Young District Hospital,young,young,,,exact_standardised,1.0,murrumbidgee,murrumbidgee,,Standardised names matched exactly.

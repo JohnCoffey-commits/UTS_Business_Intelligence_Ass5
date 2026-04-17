@@ -1,0 +1,7 @@
+exclusion_category,reason,record_count
+reporting_level,Non-hospital BHI rows excluded from primary hospital-level fact table.,67913
+analysis_window,Selected hospital-level measure rows outside 2018 Q1 to 2024 Q4 excluded from final BI fact.,21348
+measure_selection_rows,Hospital-level in-window rows excluded because their measures did not meet the primary-fact selection rule.,75635
+measure_selection,Candidate hospital measures not selected for primary fact. See selected_measures.csv for detailed reasons.,54
+hospital_mapping,BHI hospital names not confidently joined to NSW Health services metadata.,3
+numeric_values,Final fact rows with missing/suppressed/non-numeric measure_value.,164

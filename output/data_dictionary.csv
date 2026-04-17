@@ -1,0 +1,75 @@
+table_name,column_name,dtype,description
+fact_ed_hospital_quarter,hospital_name_std,object,Standardised hospital key used for joins and grouping.
+fact_ed_hospital_quarter,hospital_name_raw,object,Pipeline-generated field from source data or documented transformation.
+fact_ed_hospital_quarter,nsw_name_raw,object,Pipeline-generated field from source data or documented transformation.
+fact_ed_hospital_quarter,quarter_end_date,datetime64[ns],Calendar quarter end date.
+fact_ed_hospital_quarter,year,Int64,Calendar year of reporting quarter.
+fact_ed_hospital_quarter,quarter,Int64,Calendar quarter number.
+fact_ed_hospital_quarter,year_quarter,object,Readable year-quarter label.
+fact_ed_hospital_quarter,lhd_std,object,Standardised Local Health District / network name from BHI.
+fact_ed_hospital_quarter,lhd_shortname,object,Pipeline-generated field from source data or documented transformation.
+fact_ed_hospital_quarter,peer_group,object,BHI peer group for hospital benchmarking.
+fact_ed_hospital_quarter,measure_key,object,Pipeline-generated field from source data or documented transformation.
+fact_ed_hospital_quarter,measure_name,object,BHI measure name.
+fact_ed_hospital_quarter,metric,object,"Measure unit such as %, Minutes, or Number."
+fact_ed_hospital_quarter,measure_role,object,Pipeline-generated field from source data or documented transformation.
+fact_ed_hospital_quarter,direction,object,Pipeline-generated field from source data or documented transformation.
+fact_ed_hospital_quarter,measure_value,Float64,Numeric measure value after safe casting.
+fact_ed_hospital_quarter,measure_value_raw,object,Pipeline-generated field from source data or documented transformation.
+fact_ed_hospital_quarter,note_symbol,object,Pipeline-generated field from source data or documented transformation.
+fact_ed_hospital_quarter,note_text,object,Pipeline-generated field from source data or documented transformation.
+fact_ed_hospital_quarter,additional_notes,object,Pipeline-generated field from source data or documented transformation.
+fact_ed_hospital_quarter,join_status,object,Whether the BHI hospital record was joined to NSW Health services metadata.
+fact_ed_hospital_quarter,match_status,object,Pipeline-generated field from source data or documented transformation.
+fact_ed_hospital_quarter,lhd_match_flag,bool,Whether BHI and NSW services LHD values agree after standardisation.
+fact_ed_hospital_quarter,ed_flag,bool,True when NSW services source says the facility reports ED wait times.
+fact_ed_hospital_quarter,ed_status,object,Pipeline-generated field from source data or documented transformation.
+fact_ed_hospital_quarter,qoq_change,Float64,Quarter-on-quarter absolute change for the same hospital and measure.
+fact_ed_hospital_quarter,yoy_change,Float64,Year-on-year absolute change against the same quarter in the prior year.
+fact_ed_hospital_quarter,rolling_4q_avg,float64,"Rolling four-quarter average, calculated with at least three observed quarters."
+fact_ed_hospital_quarter,rank_statewide_qtr,float64,"Statewide quarterly rank. For performance measures, rank 1 means highest pressure/worst performance."
+fact_ed_hospital_quarter,rank_lhd_qtr,float64,"LHD quarterly rank. For performance measures, rank 1 means highest pressure/worst performance within LHD."
+fact_ed_hospital_quarter,peer_group_avg_qtr,Float64,Pipeline-generated field from source data or documented transformation.
+fact_ed_hospital_quarter,lhd_avg_qtr,Float64,Pipeline-generated field from source data or documented transformation.
+fact_ed_hospital_quarter,gap_to_peer_group_avg,float64,Signed gap to peer-group average. Positive means worse than peer average for performance measures.
+fact_ed_hospital_quarter,gap_to_lhd_avg,float64,Signed gap to LHD average. Positive means worse than LHD average for performance measures.
+fact_ed_hospital_quarter,underperform_peer_flag,bool,Pipeline-generated field from source data or documented transformation.
+fact_ed_hospital_quarter,underperform_count_4q,float64,Pipeline-generated field from source data or documented transformation.
+fact_ed_hospital_quarter,persistent_underperformance_flag,bool,True when performance is worse than peer-group average in at least three of the last four quarters.
+fact_ed_hospital_quarter,volatility_score,float64,Rolling standard deviation of quarter-on-quarter change.
+fact_ed_hospital_quarter,priority_score,float64,Composite intervention-priority score for performance measures.
+fact_ed_hospital_quarter,emergency_presentations_context,Float64,Pipeline-generated field from source data or documented transformation.
+dim_hospital,hospital_name_std,object,Standardised hospital key used for joins and grouping.
+dim_hospital,hospital_name_raw,object,Pipeline-generated field from source data or documented transformation.
+dim_hospital,nsw_name_raw,object,Pipeline-generated field from source data or documented transformation.
+dim_hospital,lhd_shortname,object,Pipeline-generated field from source data or documented transformation.
+dim_hospital,lhd_std,object,Standardised Local Health District / network name from BHI.
+dim_hospital,peer_group,object,BHI peer group for hospital benchmarking.
+dim_hospital,join_status,object,Whether the BHI hospital record was joined to NSW Health services metadata.
+dim_hospital,match_status,object,Pipeline-generated field from source data or documented transformation.
+dim_hospital,lhd_match_flag,bool,Whether BHI and NSW services LHD values agree after standardisation.
+dim_hospital,ed_status,object,Pipeline-generated field from source data or documented transformation.
+dim_hospital,ed_flag,bool,True when NSW services source says the facility reports ED wait times.
+dim_hospital,address,object,Pipeline-generated field from source data or documented transformation.
+dim_hospital,suburb,object,Pipeline-generated field from source data or documented transformation.
+dim_hospital,postcode,float64,Pipeline-generated field from source data or documented transformation.
+dim_hospital,phone,object,Pipeline-generated field from source data or documented transformation.
+dim_time,quarter_end_date,datetime64[ns],Calendar quarter end date.
+dim_time,year,int64,Calendar year of reporting quarter.
+dim_time,quarter,int64,Calendar quarter number.
+dim_time,year_quarter,object,Readable year-quarter label.
+dim_time,quarter_label,object,Pipeline-generated field from source data or documented transformation.
+fact_ed_benchmark_summary,hospital_name_std,object,Standardised hospital key used for joins and grouping.
+fact_ed_benchmark_summary,hospital_name_raw,object,Pipeline-generated field from source data or documented transformation.
+fact_ed_benchmark_summary,quarter_end_date,datetime64[ns],Calendar quarter end date.
+fact_ed_benchmark_summary,year,Int64,Calendar year of reporting quarter.
+fact_ed_benchmark_summary,quarter,Int64,Calendar quarter number.
+fact_ed_benchmark_summary,year_quarter,object,Readable year-quarter label.
+fact_ed_benchmark_summary,lhd_std,object,Standardised Local Health District / network name from BHI.
+fact_ed_benchmark_summary,peer_group,object,BHI peer group for hospital benchmarking.
+fact_ed_benchmark_summary,avg_priority_score,float64,Pipeline-generated field from source data or documented transformation.
+fact_ed_benchmark_summary,max_priority_score,float64,Pipeline-generated field from source data or documented transformation.
+fact_ed_benchmark_summary,underperforming_measure_count,int64,Pipeline-generated field from source data or documented transformation.
+fact_ed_benchmark_summary,persistent_underperforming_measure_count,int64,Pipeline-generated field from source data or documented transformation.
+fact_ed_benchmark_summary,performance_measure_count,int64,Pipeline-generated field from source data or documented transformation.
+fact_ed_benchmark_summary,priority_tier,string,Pipeline-generated field from source data or documented transformation.

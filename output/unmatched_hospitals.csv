@@ -1,0 +1,4 @@
+bhi_name_raw,nsw_name_raw,hospital_name_std,nsw_hospital_name_std,suggested_nsw_name_raw,suggested_nsw_hospital_name_std,match_status,match_score,bhi_lhd_std,nsw_lhd_std,suggested_nsw_lhd_std,notes
+Byron Central Hospital,,byron central,,Byron District Hospital,byron,unmatched_possible_candidate,0.5556,northern nsw,,northern nsw,Not joined automatically; nearest candidate similarity 0.56 requires manual review.
+Hawkesbury District Hospital,,hawkesbury,,Canterbury Hospital,canterbury,unmatched_possible_candidate,0.6,nepean blue mountains,,sydney,Not joined automatically; nearest candidate similarity 0.60 requires manual review.
+South East Regional Hospital,,south east regional,,"Scott Memorial Hospital, Scone",scott memorial scone,unmatched_possible_candidate,0.4615,southern nsw,,hunter new england,Not joined automatically; nearest candidate similarity 0.46 requires manual review.
